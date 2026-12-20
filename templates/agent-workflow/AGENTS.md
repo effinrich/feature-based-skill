@@ -13,7 +13,7 @@ Canonical instructions for any agent.
 - Existing app-level folders stay where they are; new cross-feature code goes in `src/shared/{ui,hooks,types,consts,utils}` per the skill.
 - Verify with the commands listed in `10-project-context` and `30-testing`.
 - When code moves or is renamed, update every doc that names the old path (`README.md`, handoff or plan notes, this file, the rule folders, the skill) in the same change.
-- Do not commit or push unless asked.
+- always ask and confirm before commit or push.
 
 ## Learned User Preferences
 
